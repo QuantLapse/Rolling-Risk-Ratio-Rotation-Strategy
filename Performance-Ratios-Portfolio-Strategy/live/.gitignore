@@ -1,0 +1,4 @@
+.env
+positions_state.json
+__pycache__/
+*.log
